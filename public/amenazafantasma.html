@@ -1,0 +1,117 @@
+<!DOCTYPE html>
+<html lang="es">
+
+<head>
+  <meta charset="UTF-8">
+  <meta name="viewport" content="width=device-width, initial-scale=1.0">
+  <title>Star Wars - La amenaza fantasma</title>
+  <link rel="stylesheet" href="assets/css/style.css">
+</head>
+
+<body class="relative bg-blue-900 text-white font-sans overflow-y-scroll">
+
+ <div class="absolute inset-0 bg-cover bg-center bg-no-repeat blur-sm"
+       style="background-image: url('https://revistahsm.com/wp-content/uploads/2012/02/star-wars-revistahsm.jpg');"></div>
+
+
+<div class="relative z-10 flex items-center justify-center h-full">
+</div>
+
+  <div class="absolute inset-0 bg-black/40"></div>
+
+  <div class="relative z-10 max-w-4xl mx-auto p-6 space-y-8">
+
+ <header class="bg-gray-800 bg-opacity-80 shadow-md relative z-20">
+  <div class="max-w-7xl mx-auto px-6 py-4 flex items-center justify-between">
+ 
+    <div class="flex items-center space-x-2">
+      <img src="https://img.icons8.com/ios-filled/50/ffffff/clapperboard.png" alt="Logo" class="w-8 h-8">
+      <h4 class="text-xl font-bold">Todo Posters</h4>
+    </div>
+
+    <button id="menuBtn" class="md:hidden text-white text-2xl">
+      ☰
+    </button>
+
+    <nav class="hidden md:flex space-x-6">
+      <a href="index.html" class="hover:text-yellow-400">Inicio</a>
+      <a href="nosotros.html" class="hover:text-yellow-400">Nosotros</a>
+      <a href="blog.html" class="hover:text-yellow-400">Blog</a>
+      <a href="contacto.html" class="hover:text-yellow-400">Contacto</a>
+    </nav>
+  </div>
+</header>
+
+<nav id="mobileMenu" class="hidden flex-col space-y-2 mt-2 md:hidden px-6">
+  <a href="index.html" class="hover:text-yellow-400">Inicio</a>
+  <a href="nosotros.html" class="hover:text-yellow-400">Nosotros</a>
+  <a href="blog.html" class="hover:text-yellow-400">Blog</a>
+  <a href="contacto.html" class="hover:text-yellow-400">Contacto</a>
+</nav>
+
+<script>
+  const btn = document.getElementById('menuBtn');
+  const menu = document.getElementById('mobileMenu');
+
+  btn.addEventListener('click', () => {
+    menu.classList.toggle('hidden');
+  });
+</script>
+
+  <div class="max-w-4xl mx-auto p-6 space-y-8">
+
+    <h2 class="text-3xl font-semibold text-center mb-4">Datos Básicos</h2>
+    <ul class="list-disc list-inside space-y-2 text-lg mb-8">
+      <li><strong>Director:</strong> George Lucas</li>
+      <li><strong>Año de estreno:</strong> 1999</li>
+      <li><strong>Clasificación:</strong> PG</li>
+      <li><strong>Estudio:</strong> Lucasfilm / 20th Century Fox</li>
+      <li><strong>Duración:</strong> aprox. 136 minutos</li>
+      <li><strong>Género:</strong> Ciencia Ficción / Aventura / Fantasía</li>
+    </ul>
+
+    <h3 class="text-2xl font-semibold text-center mb-4">Actores Principales</h3>
+    <ul class="list-disc list-inside space-y-1 text-lg mb-8">
+      <li>Liam Neeson como Qui-Gon Jinn</li>
+      <li>Ewan McGregor como Obi-Wan Kenobi</li>
+      <li>Natalie Portman como Padmé Amidala</li>
+      <li>Jake Lloyd como Anakin Skywalker</li>
+      <li>Ian McDiarmid como Senator Palpatine</li>
+      <li>Pernilla August como Queen Amidala</li>
+      <li>Ahmed Best como Jar Jar Binks</li>
+    </ul>
+
+    <h2 class="text-3xl font-semibold text-center mb-4">Sinopsis</h2>
+    <p class="text-lg leading-relaxed mb-6">
+      En un tiempo de agitación política, la Federación de Comercio bloquea el planeta Naboo como medida de fuerza para negociar con el Senado Galáctico. 
+      Los Caballeros Jedi Qui-Gon Jinn y Obi-Wan Kenobi son enviados para resolver la disputa, y terminan implicados en peligrosos conflictos.
+    </p>
+    <p class="text-lg leading-relaxed mb-6">
+      Paralelamente, encuentran a Anakin Skywalker, un joven esclavo con fuertes lazos con la Fuerza, cuyo destino podría cambiar el curso de la galaxia. Amidala, reina de Naboo, enfrenta amenazas tanto externas como internas mientras trata de proteger su mundo.
+    </p>
+
+    <div class="flex justify-center mb-8">
+      <iframe class="w-full max-w-3xl h-64 md:h-[500px] rounded shadow-lg"
+              src="https://www.youtube.com/embed/bD7bpG-zDJQ"
+              title="Tráiler Star Wars: La Amenaza Fantasma"
+              frameborder="0"
+              allow="accelerometer; autoplay; clipboard-write; encrypted-media; gyroscope; picture-in-picture"
+              allowfullscreen>
+      </iframe>
+    </div>
+
+  </div>
+
+<footer class="bg-gray-800 shadow-md mt-12 relative z-10">
+    <div class="max-w-7xl mx-auto px-6 py-4 flex items-center justify-between">
+      <div class="flex items-center space-x-2">
+        <img src="https://img.icons8.com/ios-filled/50/ffffff/clapperboard.png" alt="Logo" class="w-8 h-8">
+        <h2 class="text-xl font-bold">InfoPelis</h2>
+      </div>
+    <p class="text-sm text-gray-300">&copy; 2025 InfoPelis. Todos los derechos reservados.</p>
+  </div>
+</footer>
+
+
+</body>
+</html>

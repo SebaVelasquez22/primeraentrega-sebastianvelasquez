@@ -1,0 +1,128 @@
+<!DOCTYPE html>
+<html lang="es">
+
+<head>
+  <meta charset="UTF-8">
+  <meta name="viewport" content="width=device-width, initial-scale=1.0">
+  <title>Blog</title>
+  <link rel="stylesheet" href="assets/css/style.css">
+</head>
+
+<body class=" text-white">
+
+  <div class="fixed inset-0 bg-cover bg-center blur-sm -z-20"
+    style="background-image: url('https://images.unsplash.com/photo-1507525428034-b723cf961d3e');"></div>
+
+  <div class="fixed inset-0 bg-black/50 -z-10"></div>
+
+ <header class="bg-gray-800 bg-opacity-80 shadow-md relative z-20">
+  <div class="max-w-7xl mx-auto px-6 py-4 flex items-center justify-between">
+
+    <div class="flex items-center space-x-2">
+      <img src="https://img.icons8.com/ios-filled/50/ffffff/clapperboard.png" alt="Logo" class="w-8 h-8">
+      <h4 class="text-xl font-bold">Todo Posters</h4>
+    </div>
+
+    <button id="menuBtn" class="md:hidden text-white text-2xl">
+      ☰
+    </button>
+
+    <nav class="hidden md:flex space-x-6">
+      <a href="index.html" class="hover:text-yellow-400">Inicio</a>
+      <a href="nosotros.html" class="hover:text-yellow-400">Nosotros</a>
+      <a href="blog.html" class="hover:text-yellow-400">Blog</a>
+      <a href="contacto.html" class="hover:text-yellow-400">Contacto</a>
+    </nav>
+  </div>
+ </header>
+
+</header>
+
+<nav id="mobileMenu" class="hidden flex-col space-y-2 mt-2 md:hidden px-6">
+  <a href="index.html" class="hover:text-yellow-400">Inicio</a>
+  <a href="nosotros.html" class="hover:text-yellow-400">Nosotros</a>
+  <a href="blog.html" class="hover:text-yellow-400">Blog</a>
+  <a href="contacto.html" class="hover:text-yellow-400">Contacto</a>
+</nav>
+
+<script>
+  const btn = document.getElementById('menuBtn');
+  const menu = document.getElementById('mobileMenu');
+
+  btn.addEventListener('click', () => {
+    menu.classList.toggle('hidden');
+  });
+</script>
+
+
+  <main class="flex-grow relative z-10 max-w-4xl mx-auto px-6 py-12 space-y-8">
+
+  <article class="bg-gray-900/80 rounded-2xl shadow-lg p-6 space-y-4">
+    <h2 class="text-3xl font-bold mb-2">Bienvenido a nuestro Blog</h2>
+    <p class="text-gray-300">
+      Bienvenido a nuestro espacio de noticias y reseñas. Aquí compartimos novedades sobre
+      estrenos de cine, curiosidades del mundo cinematográfico y artículos de opinión. Nuestro objetivo es ofrecerte
+      contenido entretenido, informativo y fácil de leer, ya sea que busques recomendaciones para tu próxima película o
+      quieras profundizar en el detrás de cámaras de tus sagas favoritas.
+    </p>
+  </article>
+
+    <article class="bg-gray-900/80 rounded-2xl shadow-lg p-6 space-y-4">
+    <h3 class="text-2xl font-semibold">🎬 Estreno destacado: Jurassic World Rebirth</h3>
+    <p class="text-gray-300">
+      La nueva entrega de la saga Jurassic World promete emociones intensas, 
+      efectos visuales de última generación y una historia renovada que conecta con la nostalgia de los fans. 
+      Dirigida por Gareth Edwards, esta película busca llevar la franquicia a un nuevo nivel, explorando 
+      no solo la relación entre humanos y dinosaurios, sino también los dilemas éticos de la ciencia moderna.
+    </p>
+    <a href="https://www.jurassicworld.com" target="_blank" 
+       class="inline-block bg-green-400 text-black font-semibold px-4 py-2 rounded-lg shadow-md hover:bg-red-500 transition">
+      Ir a la página oficial
+    </a>
+  </article>
+
+  <article class="bg-gray-900/80 rounded-2xl shadow-lg p-6 space-y-4">
+    <h3 class="text-2xl font-semibold">📽️ Ciencia ficción: Star Wars</h3>
+    <p class="text-gray-300">
+      Cuando hablamos de ciencia ficción, es imposible no mencionar la 
+      influencia que tuvo Star Wars en el género. Más allá de ser una saga de aventuras, 
+      la obra de George Lucas marcó un antes y un después en la manera en que entendemos 
+      las películas de fantasía y ciencia ficción.
+    </p>
+    <a href="https://www.starwars.com" target="_blank" 
+       class="inline-block bg-blue-400 text-black font-semibold px-4 py-2 rounded-lg shadow-md hover:bg-red-500 transition">
+      Visitar Star Wars
+    </a>
+  </article>
+
+  <article class="bg-gray-900/80 rounded-2xl shadow-lg p-6 space-y-4">
+  <h3 class="text-2xl font-semibold">🦸 Estrenos Marvel y noticias del UCM</h3>
+  <p class="text-gray-300">
+    Marvel continúa sorprendiendo a sus fanáticos con nuevas películas y series que expanden 
+    el Universo Cinematográfico (UCM). Desde épicas batallas hasta historias de personajes 
+    que se conectan entre sí, cada estreno genera emoción y teorías entre los seguidores.
+  </p>
+  <p class="text-gray-300">
+    Mantente al día con los próximos lanzamientos, curiosidades detrás de cámaras y detalles 
+    sobre los superhéroes más icónicos del cine.
+  </p>
+  <a href="https://www.marvel.com" target="_blank" 
+     class="inline-block bg-red-400 text-black font-semibold px-4 py-2 rounded-lg shadow-md hover:bg-yellow-500 transition">
+    Visitar Marvel
+  </a>
+</article>
+
+  </main>
+
+  <footer class="bg-gray-800 shadow-md relative z-10">
+    <div class="max-w-7xl mx-auto px-6 py-4 flex items-center justify-between">
+      <div class="flex items-center space-x-2">
+        <img src="https://img.icons8.com/ios-filled/50/ffffff/clapperboard.png" alt="Logo" class="w-8 h-8">
+        <h1 class="text-xl font-bold">InfoPelis</h1>
+      </div>
+      <p class="text-sm text-gray-300">&copy; 2025 InfoPelis. Derechos reservados.</p>
+    </div>
+  </footer>
+
+</body>
+</html>

@@ -1,0 +1,130 @@
+<!DOCTYPE html>
+<html lang="es">
+
+<head>
+  <meta charset="UTF-8">
+  <meta name="viewport" content="width=device-width, initial-scale=1.0">
+  <title>4 Fantasticos</title>
+  <link rel="stylesheet" href="assets/css/style.css">
+  <script src="https://cdn.tailwindcss.com"></script>
+</head>
+
+<body class="relative bg-blue-900 text-white font-sans overflow-y-scroll">
+
+  <div class="absolute inset-0 bg-cover bg-center bg-no-repeat blur-sm"
+       style="background-image: url('https://i.pinimg.com/736x/44/71/b8/4471b8cab37dbb546af9d839e8d30807.jpg');"></div>
+
+  <div class="absolute inset-0 bg-black/40"></div>
+
+  <div class="relative z-10 max-w-4xl mx-auto p-6 space-y-8">
+
+    <header class="bg-gray-800 bg-opacity-80 shadow-md relative z-20">
+  <div class="max-w-7xl mx-auto px-6 py-4 flex items-center justify-between">
+
+    <div class="flex items-center space-x-2">
+      <img src="https://img.icons8.com/ios-filled/50/ffffff/clapperboard.png" alt="Logo" class="w-8 h-8">
+      <h4 class="text-xl font-bold">Todo Posters</h4>
+    </div>
+
+    <button id="menuBtn" class="md:hidden text-white text-2xl">
+      ☰
+    </button>
+
+    <nav class="hidden md:flex space-x-6">
+      <a href="index.html" class="hover:text-yellow-400">Inicio</a>
+      <a href="nosotros.html" class="hover:text-yellow-400">Nosotros</a>
+      <a href="blog.html" class="hover:text-yellow-400">Blog</a>
+      <a href="contacto.html" class="hover:text-yellow-400">Contacto</a>
+    </nav>
+  </div>
+</header>
+
+<nav id="mobileMenu" class="hidden flex-col space-y-2 mt-2 md:hidden px-6">
+  <a href="index.html" class="hover:text-yellow-400">Inicio</a>
+  <a href="nosotros.html" class="hover:text-yellow-400">Nosotros</a>
+  <a href="blog.html" class="hover:text-yellow-400">Blog</a>
+  <a href="contacto.html" class="hover:text-yellow-400">Contacto</a>
+</nav>
+
+<script>
+  const btn = document.getElementById('menuBtn');
+  const menu = document.getElementById('mobileMenu');
+
+  btn.addEventListener('click', () => {
+    menu.classList.toggle('hidden');
+  });
+</script>
+
+
+    <h2 class="text-3xl font-semibold text-center mb-4">Datos Básicos</h2>
+    <ul class="list-disc list-inside space-y-2 text-lg mb-8">
+      <li><strong>Director:</strong> Matt Shakman</li>
+      <li><strong>Productor:</strong> Kevin Feige</li>
+      <li><strong>Guion / Escritores:</strong> Josh Friedman, Eric Pearson, Jeff Kaplan, Ian Springer</li>
+      <li><strong>Estudio / Distribución:</strong> Marvel Studios / Walt Disney Studios Motion Pictures</li>
+      <li><strong>Clasificación:</strong> PG-13</li>
+      <li><strong>Fecha de estreno:</strong> 25 de julio de 2025</li>
+      <li><strong>Recaudación:</strong> Total mundial: US$ 519,8 millones</li>
+    </ul>
+
+    <h3 class="text-2xl font-semibold text-center mb-4">Actores Principales</h3>
+    <ul class="list-disc list-inside space-y-1 text-lg mb-8">
+      <li>Pedro Pascal: Reed Richards / Señor Fantástico</li>
+      <li>Vanessa Kirby: Sue Storm / Mujer Invisible</li>
+      <li>Joseph Quinn: Johnny Storm / La Antorcha Humana</li>
+      <li>Ebon Moss-Bachrach: Ben Grimm / La Cosa</li>
+      <li>Ralph Ineson: Galactus</li>
+      <li>Julia Garner: Shalla-Bal / Surfista Plateado</li>
+      <li>Natasha Lyonne: Rachel Rozman</li>
+      <li>Sarah Niles: Lynne Nichols</li>
+      <li>Mark Gatiss: Ted Gilbert</li>
+    </ul>
+
+    <h2 class="text-3xl font-semibold text-center mb-4">Sinopsis</h2>
+    <p class="text-lg leading-relaxed mb-6">
+      Los Cuatro Fantásticos: Primeros Pasos nos lleva a un mundo retro-futurista inspirado en los años 60,
+      dentro del Universo Cinematográfico Marvel. El equipo de superhéroes compuesto por Reed Richards
+      (Mister Fantástico), Sue Storm (Mujer Invisible), Johnny Storm (La Antorcha Humana) y Ben Grimm (La Cosa)
+      debe aprender a combinar sus roles como héroes con los lazos familiares que los unen.
+    </p>
+    <p class="text-lg leading-relaxed mb-6">
+      Su mayor reto es enfrentar a Galactus, un ser cósmico que amenaza con devorar la Tierra,
+      y su heraldo el Surfista Plateado (Shalla-Bal). Además, hay un componente personal: el hijo pequeño
+      de Reed y Sue Richards se vuelve un objetivo importante dentro del conflicto, lo que hace que la amenaza
+      deje de ser solo global y toque lo íntimo.
+    </p>
+
+    <ul class="list-disc list-inside space-y-2 text-lg mb-8">
+      <li>Marca el segundo reboot de los Cuatro Fantásticos dentro del cine, esta vez ya integrados plenamente en el MCU.</li>
+      <li>Música: Michael Giacchino</li>
+      <li>Duración: 114 minutos</li>
+      <li>Montaje / Edición: Nona Khodai, Tim Roche</li>
+      <li>Estética retro-futurista: diseños visuales inspirados en los 60, sets prácticos, mezcla de ciencia ficción clásica con tecnología moderna.</li>
+    </ul>
+
+    <h3 class="text-2xl font-semibold text-center mb-4">Tráiler Oficial</h3>
+    <div class="flex justify-center mb-6">
+      <iframe 
+        class="w-full max-w-3xl h-64 md:h-[500px] rounded shadow-lg" 
+        src="https://www.youtube.com/embed/waf9snfaUFw" 
+        title="Tráiler de la película" 
+        frameborder="0" 
+        allow="accelerometer; autoplay; clipboard-write; encrypted-media; gyroscope; picture-in-picture" 
+        allowfullscreen>
+      </iframe>
+    </div>
+  </div>
+
+<footer class="bg-gray-800 shadow-md relative z-10 mt-12">
+    <div class="max-w-7xl mx-auto px-6 py-4 flex items-center justify-between">
+      <div class="flex items-center space-x-2">
+        <img src="https://img.icons8.com/ios-filled/50/ffffff/clapperboard.png" alt="Logo" class="w-8 h-8">
+        <h1 class="text-xl font-bold">InfoPelis</h1>
+      </div>
+    <p class="text-sm text-gray-300">&copy; 2025 InfoPelis. Todos los derechos reservados.</p>
+  </div>
+</footer>
+
+
+</body>
+</html>

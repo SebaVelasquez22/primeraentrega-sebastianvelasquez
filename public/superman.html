@@ -1,0 +1,135 @@
+
+<!DOCTYPE html>
+<html lang="es">
+<head>
+  <meta charset="UTF-8">
+  <meta name="viewport" content="width=device-width, initial-scale=1.0">
+  <title>Superman 2025</title>
+  <link rel="stylesheet" href="assets/css/style.css">
+  <script src="https://cdn.tailwindcss.com"></script>
+</head>
+
+<body class="relative bg-blue-900 text-white font-sans overflow-y-scroll">
+
+  <div class="absolute inset-0 bg-cover bg-center bg-no-repeat blur-sm" 
+       style="background-image: url('https://preview.redd.it/this-shot-is-the-perfect-mix-of-adorable-and-epic-superman-v0-16jktdhpj68f1.jpeg?width=1080&crop=smart&auto=webp&s=8c9881c961b51f993b1e55459d7fa65491c7b70e');"></div>
+
+  <div class="absolute inset-0 bg-black/40"></div>
+
+  <div class="relative z-10 max-w-4xl mx-auto p-6 space-y-8">
+
+    <header class="bg-gray-800 bg-opacity-80 shadow-md relative z-20">
+  <div class="max-w-7xl mx-auto px-6 py-4 flex items-center justify-between">
+  
+    <div class="flex items-center space-x-2">
+      <img src="https://img.icons8.com/ios-filled/50/ffffff/clapperboard.png" alt="Logo" class="w-8 h-8">
+      <h4 class="text-xl font-bold">Todo Posters</h4>
+    </div>
+
+    <button id="menuBtn" class="md:hidden text-white text-2xl">
+      ☰
+    </button>
+
+    <nav class="hidden md:flex space-x-6">
+      <a href="index.html" class="hover:text-yellow-400">Inicio</a>
+      <a href="nosotros.html" class="hover:text-yellow-400">Nosotros</a>
+      <a href="blog.html" class="hover:text-yellow-400">Blog</a>
+      <a href="contacto.html" class="hover:text-yellow-400">Contacto</a>
+    </nav>
+  </div>
+</header>
+
+<nav id="mobileMenu" class="hidden flex-col space-y-2 mt-2 md:hidden px-6">
+  <a href="index.html" class="hover:text-yellow-400">Inicio</a>
+  <a href="nosotros.html" class="hover:text-yellow-400">Nosotros</a>
+  <a href="blog.html" class="hover:text-yellow-400">Blog</a>
+  <a href="contacto.html" class="hover:text-yellow-400">Contacto</a>
+</nav>
+
+<script>
+  const btn = document.getElementById('menuBtn');
+  const menu = document.getElementById('mobileMenu');
+
+  btn.addEventListener('click', () => {
+    menu.classList.toggle('hidden');
+  });
+</script>
+
+
+    <h2 class="text-4xl font-bold text-center">Datos Básicos</h2>
+    <ul class="list-disc list-inside space-y-2 text-lg mb-6">
+      <li><strong>Director Principal:</strong> James Gunn</li>
+      <li><strong>Productores Principales:</strong> James Gunn y Peter Safran, como cabeza de DC Studios</li>
+      <li><strong>Género:</strong> Acción, Aventura, Ciencia Ficción y Superhéroes</li>
+      <li><strong>Clasificación:</strong> +12</li>
+      <li><strong>Estreno a nivel mundial:</strong> 11 de Julio de 2025</li>
+      <li><strong>Recaudación en Estados Unidos y Canadá:</strong> ~US$ 353.9 millones</li>
+      <li><strong>Recaudación a nivel mundial:</strong> US$ 615.1 millones</li>
+    </ul>
+
+    <h2 class="text-3xl font-semibold text-center">Actores Principales</h2>
+    <ul class="list-disc list-inside space-y-2 text-lg">
+      <li>David Corenswet como Clark Kent / Superman</li>
+      <li>Rachel Brosnahan como Lois Lane</li>
+      <li>Nicholas Hoult como Lex Luthor</li>
+      <li>Nathan Fillion como Guy Gardne / Green Lantern</li>
+      <li>Isabela Merced como Kendra Saunders / Hawkgirl</li>
+      <li>Edi Gathegi como Michael Holt / Mr. Terrific</li>
+      <li>Anthony Carrigan como Rex Mason / Metamorpho</li>
+      <li>María Gabriela de Faría como Angela Spica / The Engineer</li>
+    </ul>
+
+    <h3 class="text-3xl font-semibold text-center">Sinopsis</h3>
+    <p class="text-lg leading-relaxed">
+      Clark Kent vive en la Tierra, habiendo ya revelado su identidad como Superman y trabajando también
+      como reportero del Daily Planet. Tres años después de iniciar como superhéroe, enfrenta las repercusiones
+      de intervenir en conflictos internacionales, lo que ha generado desconfianza pública. Lex Luthor,
+      con ambiciones tecnológicas y políticas, conspira para desestabilizar su imagen y derrotarlo. Superman
+      debe reconciliar su herencia kryptoniana con los valores humanos que lo criaron en Smallville. Lo apoyan
+      personajes como Lois Lane, su perro Krypto y varios metahumanos (ej. Hawkgirl, Mr. Terrific),
+      mientras luchan contra amenazas tanto externas como internas, incluyendo manipulaciones, máquinas,
+      villanos, y crisis que ponen a prueba su integridad.
+    </p>
+
+    <p class="text-lg leading-relaxed">
+      El tono mezcla acción, aventuras épicas con momentos emocionales y reflexivos: se da importancia a la vulnerabilidad
+      del héroe, a la idea de que el bien y la bondad siguen siendo valiosos aun cuando el mundo es cínico.
+    </p>
+
+    <ul class="list-disc list-inside space-y-2 text-lg">
+      <li>Banda sonora: Compuesta por John Murphy y David Fleming. Se incorpora también el tema clásico de Superman de John Williams.</li>
+      <li>Diseño, estética y tono visual: Inspirados en cómics de la Silver Age, con retro-futurismo y ciencia ficción optimista.</li>
+      <li>Duración y ritmo: 2h 09 minutos, permite desarrollar tanto secuencias de acción como componentes emocionales.</li>
+    </ul>
+
+    <h3 class="text-2xl font-semibold text-center mb-4">Tráiler Oficial</h3>
+    <div class="flex justify-center mb-6">
+      <iframe 
+        class="w-full max-w-3xl h-64 md:h-[500px] rounded shadow-lg" 
+        src="https://www.youtube.com/embed/0X_kBulSMjQ" 
+        title="Tráiler de la película" 
+        frameborder="0" 
+        allow="accelerometer; autoplay; clipboard-write; encrypted-media; gyroscope; picture-in-picture" 
+        allowfullscreen>
+      </iframe>
+    </div>
+
+    <div id="modal" class="fixed inset-0 bg-black bg-opacity-80 justify-center items-center hidden">
+      <iframe id="trailerIframe" class="w-11/12 h-96 md:h-[600px]" data-src="https://www.youtube.com/embed/0X_kBulSMjQ" allowfullscreen></iframe>
+    </div>
+
+  </div>
+
+<footer class="bg-gray-800 shadow-md mt-12 relative z-10">
+  <div class="max-w-7xl mx-auto px-6 py-4 flex items-center justify-between">
+    <div class="flex items-center space-x-2">
+      <img src="https://img.icons8.com/ios-filled/50/ffffff/clapperboard.png" alt="Logo" class="w-8 h-8">
+      <h2 class="text-xl font-bold">InfoPelis</h2>
+    </div>
+    <p class="text-sm text-gray-300">&copy; 2025 InfoPelis. Todos los derechos reservados.</p>
+  </div>
+</footer>
+
+
+</body>
+</html>

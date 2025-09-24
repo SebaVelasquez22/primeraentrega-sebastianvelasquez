@@ -1,0 +1,133 @@
+<!DOCTYPE html>
+<html lang="es">
+
+<head>
+  <meta charset="UTF-8">
+  <meta name="viewport" content="width=device-width, initial-scale=1.0">
+  <title>Star Wars - El imperio contraataca</title>
+  <link rel="stylesheet" href="assets/css/style.css">
+</head>
+
+<body class="relative bg-blue-900 text-white font-sans overflow-y-scroll">
+
+  <div class="absolute inset-0 bg-cover bg-center bg-no-repeat blur-xs"
+       style="background-image: url('https://es.web.img3.acsta.net/medias/nmedia/18/72/73/89/20535463.jpg');"></div>
+
+  <div class="absolute inset-0 bg-black/40"></div>
+
+  <div class="relative z-10 max-w-4xl mx-auto p-6 space-y-8">
+
+  <header class="bg-gray-800 bg-opacity-80 shadow-md relative z-20">
+  <div class="max-w-7xl mx-auto px-6 py-4 flex items-center justify-between">
+ 
+    <div class="flex items-center space-x-2">
+      <img src="https://img.icons8.com/ios-filled/50/ffffff/clapperboard.png" alt="Logo" class="w-8 h-8">
+      <h4 class="text-xl font-bold">Todo Posters</h4>
+    </div>
+
+    <button id="menuBtn" class="md:hidden text-white text-2xl">
+      ☰
+    </button>
+
+    <nav class="hidden md:flex space-x-6">
+      <a href="index.html" class="hover:text-yellow-400">Inicio</a>
+      <a href="nosotros.html" class="hover:text-yellow-400">Nosotros</a>
+      <a href="blog.html" class="hover:text-yellow-400">Blog</a>
+      <a href="contacto.html" class="hover:text-yellow-400">Contacto</a>
+    </nav>
+  </div>
+</header>
+
+<nav id="mobileMenu" class="hidden flex-col space-y-2 mt-2 md:hidden px-6">
+  <a href="index.html" class="hover:text-yellow-400">Inicio</a>
+  <a href="nosotros.html" class="hover:text-yellow-400">Nosotros</a>
+  <a href="blog.html" class="hover:text-yellow-400">Blog</a>
+  <a href="contacto.html" class="hover:text-yellow-400">Contacto</a>
+</nav>
+
+<script>
+  const btn = document.getElementById('menuBtn');
+  const menu = document.getElementById('mobileMenu');
+
+  btn.addEventListener('click', () => {
+    menu.classList.toggle('hidden');
+  });
+</script>
+
+
+  <style>
+
+    h1{
+      text-align: center;
+      margin-bottom: 20px;
+      font-size: 70px;
+    }
+    li {
+      margin-bottom: 8px;
+    }
+  </style>
+
+  <h2 class="text-4xl font-bold text-center">Datos Básicos</h2>
+  <ul class="list-disc list-inside space-y-2 text-lg mb-6">
+    <li><strong>Título original:</strong> Star Wars: The Empire Strikes Back</li>
+    <li><strong>Director:</strong> Irvin Kershner</li>
+    <li><strong>Productor:</strong> Gary Kurtz</li>
+    <li><strong>Guion:</strong> Leigh Brackett y Lawrence Kasdan</li>
+    <li><strong>Historia:</strong> George Lucas</li>
+    <li><strong>Estudio / Distribución:</strong> Lucasfilm / 20th Century Fox</li>
+    <li><strong>Clasificación:</strong> PG</li>
+    <li><strong>Fecha de estreno:</strong> 21 de mayo de 1980</li>
+    <li><strong>Recaudación mundial:</strong> ~ US$ 538 millones</li>
+  </ul>
+
+  <h2 class="text-3xl font-semibold text-center">Actores Principales</h2>
+  <ul class="list-disc list-inside space-y-2 text-lg">
+    <li>Mark Hamill como Luke Skywalker</li>
+    <li>Harrison Ford como Han Solo</li>
+    <li>Carrie Fisher como Leia Organa</li>
+    <li>Billy Dee Williams como Lando Calrissian</li>
+    <li>Anthony Daniels como C-3PO</li>
+    <li>Kenny Baker como R2-D2</li>
+    <li>David Prowse (voz James Earl Jones) como Darth Vader</li>
+    <li>Frank Oz como Yoda</li>
+  </ul>
+
+  <h3 class="text-3xl font-semibold text-center">Sinopsis</h3>
+ <p class="text-lg leading-relaxed">
+    Tras la destrucción de la Estrella de la Muerte, la Rebelión sufre un contraataque implacable por parte del Imperio Galáctico. 
+    Luke Skywalker viaja al planeta Dagobah para entrenar con el maestro Yoda, mientras Han Solo y la princesa Leia 
+    intentan escapar del acoso imperial. La película culmina con uno de los giros más memorables en la historia del cine, 
+    redefiniendo el destino de los héroes y el equilibrio de la Fuerza.
+  </p>
+
+ <h3 class="text-2xl font-semibold text-center mb-4">Detalles adicionales</h3>
+  <ul>
+    <li>Música: Compuesta por John Williams</li>
+    <li>Duración: 124 minutos</li>
+    <li>Montaje / Edición: Paul Hirsch</li>
+    <li>Escenarios icónicos: Hoth, Dagobah y Ciudad Nube</li>
+  </ul>
+
+  <div class="flex justify-center mb-8">
+    <iframe class="w-full max-w-3xl h-64 md:h-[500px] rounded shadow-lg"
+            src="https://www.youtube.com/embed/JNwNXF9Y6kY"
+            title="Tráiler Star Wars: El Imperio Contraataca"
+            frameborder="0"
+            allow="accelerometer; autoplay; clipboard-write; encrypted-media; gyroscope; picture-in-picture"
+            allowfullscreen>
+    </iframe>
+  </div>
+
+<footer class="bg-gray-800 shadow-md mt-12 relative z-10">
+    <div class="max-w-7xl mx-auto px-6 py-4 flex items-center justify-between">
+      <div class="flex items-center space-x-2">
+        <img src="https://img.icons8.com/ios-filled/50/ffffff/clapperboard.png" alt="Logo" class="w-8 h-8">
+        <h4 class="text-xl font-bold">InfoPelis</h4>
+      </div>
+    <p class="text-sm text-gray-300">&copy; 2025 InfoPelis. Derechos reservados.</p>
+  </div>
+</footer>
+
+
+</body>
+</html>

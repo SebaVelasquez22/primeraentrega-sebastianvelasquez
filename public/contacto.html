@@ -1,0 +1,116 @@
+<!DOCTYPE html>
+<html lang="es">
+<head>
+    <meta charset="UTF-8">
+    <meta name="viewport" content="width=device-width, initial-scale=1.0">
+    <title>Contacto</title>
+    <link rel="stylesheet" href="assets/css/style.css">
+</head>
+<body class="flex flex-col min-h-screen text-white font-sans bg-blue-900">
+
+  <div class="fixed inset-0 bg-cover bg-center blur-sm -z-20"
+       style="background-image: url('https://encrypted-tbn0.gstatic.com/images?q=tbn:ANd9GcQG01EEHcSjOm0nRaTDeuST6UaDUsPwPqcIHw&s');"></div>
+  <div class="fixed inset-0 bg-black/50 -z-10"></div>
+
+<header class="bg-gray-800 bg-opacity-80 shadow-md relative z-20">
+  <div class="max-w-7xl mx-auto px-6 py-4 flex items-center justify-between">
+
+    <div class="flex items-center space-x-2">
+      <img src="https://img.icons8.com/ios-filled/50/ffffff/clapperboard.png" alt="Logo" class="w-8 h-8">
+      <h4 class="text-xl font-bold">Todo Posters</h4>
+    </div>
+
+    <button id="menuBtn" class="md:hidden text-white text-2xl">
+      ☰
+    </button>
+
+    <nav class="hidden md:flex space-x-6">
+      <a href="index.html" class="hover:text-yellow-400">Inicio</a>
+      <a href="nosotros.html" class="hover:text-yellow-400">Nosotros</a>
+      <a href="blog.html" class="hover:text-yellow-400">Blog</a>
+      <a href="contacto.html" class="hover:text-yellow-400">Contacto</a>
+    </nav>
+  </div>
+</header>
+
+<nav id="mobileMenu" class="hidden flex-col space-y-2 mt-2 md:hidden px-6">
+  <a href="index.html" class="hover:text-yellow-400">Inicio</a>
+  <a href="nosotros.html" class="hover:text-yellow-400">Nosotros</a>
+  <a href="blog.html" class="hover:text-yellow-400">Blog</a>
+  <a href="contacto.html" class="hover:text-yellow-400">Contacto</a>
+</nav>
+
+<script>
+  const btn = document.getElementById('menuBtn');
+  const menu = document.getElementById('mobileMenu');
+
+  btn.addEventListener('click', () => {
+    menu.classList.toggle('hidden');
+  });
+</script>
+
+<main class="flex-grow relative z-10 max-w-4xl mx-auto px-6 py-12 space-y-8">
+
+    <article class="bg-gray-900/80 rounded-2xl shadow-lg p-6 space-y-4">
+      <h2 class="text-3xl font-bold mb-2">Contáctanos</h2>
+      <p class="text-gray-300">
+        Nos encantaría saber de ti. Ya sea para sugerencias, comentarios o preguntas sobre nuestro contenido,
+        completa el formulario a continuación o utiliza nuestras vías de contacto directo.
+      </p>
+    </article>
+
+    <article class="bg-gray-900/80 rounded-2xl shadow-lg p-6 space-y-4">
+      <h3 class="text-2xl font-semibold mb-4">Envíanos un mensaje</h3>
+      <form class="space-y-4">
+        <div>
+          <label class="block mb-1" for="name">Nombre</label>
+          <input type="text" id="name" placeholder="Tu nombre" 
+                 class="w-full p-2 rounded bg-gray-800 border border-gray-700 focus:outline-none focus:ring-2 focus:ring-yellow-400">
+        </div>
+        <div>
+          <label class="block mb-1" for="email">Correo electrónico</label>
+          <input type="email" id="email" placeholder="tu@email.com" 
+                 class="w-full p-2 rounded bg-gray-800 border border-gray-700 focus:outline-none focus:ring-2 focus:ring-yellow-400">
+        </div>
+        <div>
+          <label class="block mb-1" for="subject">Asunto</label>
+          <input type="text" id="subject" placeholder="Asunto del mensaje" 
+                 class="w-full p-2 rounded bg-gray-800 border border-gray-700 focus:outline-none focus:ring-2 focus:ring-yellow-400">
+        </div>
+        <div>
+          <label class="block mb-1" for="message">Mensaje</label>
+          <textarea id="message" rows="5" placeholder="Escribe tu mensaje aquí" 
+                    class="w-full p-2 rounded bg-gray-800 border border-gray-700 focus:outline-none focus:ring-2 focus:ring-yellow-400"></textarea>
+        </div>
+        <button type="submit" 
+                class="bg-yellow-400 text-black font-semibold px-4 py-2 rounded shadow-md hover:bg-yellow-500 transition">
+          Enviar mensaje
+        </button>
+      </form>
+    </article>
+
+    <article class="bg-gray-900/80 rounded-2xl shadow-lg p-6 space-y-4">
+      <h3 class="text-2xl font-semibold mb-2">Otras formas de contactarnos</h3>
+      <ul class="text-gray-300 list-disc list-inside space-y-1">
+        <li>Email: <a href="mailto:info@infopelis.com" class="text-yellow-400 hover:underline">info@infopelis.com</a></li>
+        <li>Teléfono: +56 9 8606 8835</li>
+        <li>Instagram: <a href="#" class="text-yellow-400 hover:underline">@InfoPelis</a></li>
+        <li>Twitter: <a href="#" class="text-yellow-400 hover:underline">@InfoPelis</a></li>
+      </ul>
+    </article>
+
+  </main>
+
+  <footer class="bg-gray-800 shadow-md relative z-10">
+    <div class="max-w-7xl mx-auto px-6 py-4 flex items-center justify-between">
+      <div class="flex items-center space-x-2">
+        <img src="https://img.icons8.com/ios-filled/50/ffffff/clapperboard.png" 
+             alt="Logo" class="w-8 h-8">
+        <h1 class="text-xl font-bold">InfoPelis</h1>
+      </div>
+      <p class="text-sm text-gray-300">&copy; 2025 InfoPelis. Derechos reservados.</p>
+    </div>
+  </footer>
+
+</body>
+</html>
